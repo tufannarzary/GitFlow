@@ -1,0 +1,4 @@
+Version 1.0 Release Notes
+
+- Introduced new login functionality with username and password fields
+- Enhanced login form styling with modern CSS for better user experience
